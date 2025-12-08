@@ -39,5 +39,6 @@ python scripts/run_pipeline.py --input-dir --do-run-normalization /your/input/di
 ```
 Example output:
 
+<img width="2500" height="3000" alt="TYC331908921_raw_clip_norm_ls" src="https://github.com/user-attachments/assets/130fbf46-c3df-4eb7-89df-60bf5b57b368" />
 
 
