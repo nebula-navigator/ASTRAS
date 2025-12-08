@@ -37,6 +37,23 @@ for per run normalization, you can invoke:
 
 python scripts/run_pipeline.py --input-dir --do-run-normalization /your/input/directory/ --targets TYC56 TYC57
 ```
+Configurable Parameters:
+
+MAD_SIGMA clipping threshold in units of median absolute deviation. Points outside n_sigma * 1.4826 * MAD are removed (Default: 3.0)
+
+DO_DAY_BINNING when enabled averages observations within each integer day to produce one point per day. Use this to suppress sub-day sampling aliases. (Default: Disabled)
+
+DO_RUN_NORMALIZATION divides each observing run by its median flux to reduce inter-run offsets. (Default: Disabled)
+
+MIN_PERIOD_D minimum period in days considered scientifically relevant. Shorter peaks may be de-emphasized by the automated selection. (Default: 5.0 days)
+
+MAX_FREQ maximum frequency in cycles per day scanned by the periodogram.
+
+N_FREQ number of frequency samples for the Lomb–Scargle computation.
+
+FAP_LEVELS analytic false alarm probability levels used for display.
+
+
 Example output:
 
 <img width="2500" height="3000" alt="TYC331908921_raw_clip_norm_ls" src="https://github.com/user-attachments/assets/130fbf46-c3df-4eb7-89df-60bf5b57b368" />
