@@ -12,10 +12,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from asas_pkg.data_loader import load_asas_csv, LoaderError
-from asas_pkg.preprocess import mad_mask, bin_by_integer_day, split_runs_by_night
-from asas_pkg.periodogram import compute_frequency_grid, compute_ls, spectral_window
-from asas_pkg.plotting import plot_target
+from astras.data import load_asas_csv, LoaderError
+from astras.preprocess import mad_mask, bin_by_integer_day, split_runs_by_night
+from astras.periodogram import compute_frequency_grid, compute_ls, spectral_window
+from astras.plot import plot_target
 
 def main():
     parser = argparse.ArgumentParser(
@@ -136,7 +136,7 @@ def main():
         peak_order = peak_idxs[np.argsort(power[peak_idxs])[::-1]]
 
         # choose top 3 non lunar
-        from asas_pkg.utils import is_lunar_period
+        from astras.utils import is_lunar_period
         top_periods = []; top_powers = []; top_flags = []
         for idxp in peak_order:
             p = 1.0 / freq[idxp]
