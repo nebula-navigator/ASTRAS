@@ -36,5 +36,8 @@ for per run normalization, you can invoke:
 ```bash
 
 python scripts/run_pipeline.py --input-dir --do-run-normalization /your/input/directory/ --targets TYC56 TYC57
-
 ```
+Example output:
+
+
+
