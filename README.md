@@ -2,7 +2,7 @@
 
 ASTRAS is the ASAS-SN Time-series Run Analysis and Spectral-windows pipeline.
 
-ASTRAS implements a compact, tested and reproducible workflow to turn ASAS-SN style photometric light curves into publication quality diagnostic figures and summary tables. The pipeline focuses on robust preprocessing, run-aware handling of observations, Lomb–Scargle periodograms with analytic false alarm thresholds, and spectral window estimation for sampling diagnostics.
+ASTRAS implements a compact, tested and reproducible workflow to produce ASAS-SN photometric light curves from ASAS data. The pipeline focuses on robust preprocessing, run-aware handling of observations, Lomb–Scargle periodograms with analytic false alarm thresholds, and spectral window estimation for sampling diagnostics.
 
 
 ## Installation
